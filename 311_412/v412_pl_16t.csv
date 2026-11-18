@@ -1,0 +1,19 @@
+operation,resolution,cpu_ms,gpu_ms,speedup,note
+PL_Defect_Detection,HD1080,24.332,23.93,1.017,contains the fixed-delay inference placeholder; downloads diff image before it
+PL_Geometry_Correction,HD1080,24.767,24.028,1.031,contains the fixed-delay inference placeholder; downloads normalized frame before it
+PL_Tracking_Preprocess,HD1080,23.439,22.586,1.038,contains the fixed-delay inference placeholder; downloads tensor before it
+PL_Color_Inspection,HD1080,7.299,9.907,0.737,
+PL_OCR_Preprocess,HD1080,8.182,7.493,1.092,
+PL_Motion_Detection,HD1080,6.05,4.397,1.376,
+PL_Blob_Measurement,HD1080,13.259,14.623,0.907,ends with T42_shape_connected_components: silent CPU fallback + transfer tax
+PL_Focus_Check,HD1080,6.539,6.377,1.025,std dev bypasses issue 20542/20565: download then CPU compute (see T41_stats_mean_std_dev)
+PL_Template_Alignment,HD1080,33.401,21.353,1.564,
+PL_Defect_Detection,2K,29.666,30.661,0.968,contains the fixed-delay inference placeholder; downloads diff image before it
+PL_Geometry_Correction,2K,33.085,29.64,1.116,contains the fixed-delay inference placeholder; downloads normalized frame before it
+PL_Tracking_Preprocess,2K,26.883,25.673,1.047,contains the fixed-delay inference placeholder; downloads tensor before it
+PL_Color_Inspection,2K,11.905,16.863,0.706,
+PL_OCR_Preprocess,2K,14.785,13.965,1.059,
+PL_Motion_Detection,2K,9.513,7.922,1.201,
+PL_Blob_Measurement,2K,20.101,23.49,0.856,ends with T42_shape_connected_components: silent CPU fallback + transfer tax
+PL_Focus_Check,2K,11.124,10.558,1.054,std dev bypasses issue 20542/20565: download then CPU compute (see T41_stats_mean_std_dev)
+PL_Template_Alignment,2K,57.051,36.017,1.584,
